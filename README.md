@@ -1,56 +1,103 @@
-<h1 align="left">Hi 👋, I'm Mayur </h1>
 
-###
-<div align="left">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Smayur0.Smayur0&left_color=grey&right_color=blue"  />
-</div>
+<h1 align="center">Hi 👋, I'm Mayur Shelke</h1>
 
-###
-<p align="left">A programmer and web developer.</p>
+<h3 align="center">Full Stack Developer | MERN Stack | AI Enthusiast</h3>
 
-###
+<p align="center">
+  Building scalable web applications and exploring the possibilities of AI.
+</p>
 
-<h2 align="left">About me</h2>
+<p align="center">
+  <a href="https://mayurshelke.dev" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-mayurshelke.dev-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/Smayur0" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://x.com/Smayur0" target="_blank">
+    <img src="https://img.shields.io/badge/X-Follow-black?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
+  </a>
+</p>
 
-###
-<p align="left">✨ 3 years experience in MERN stack Development.</p>
-<p align="left">✨ Currently working on React, React-Native, Next, NodeJs, Typescript, Javascript, Postgress, AWS.<br>📚 I'm currently learning Jenkins, web3.</p>
+<p align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Smayur0.Smayur0&left_color=grey&right_color=blue" alt="Profile Views"/>
+</p>
 
-###
+---
 
-<h2 align="left">I code with</h2>
+## 👨‍💻 About Me
 
-###
+- 💼 3+ years of experience building **Full Stack Web Applications**.
+- 🚀 Experienced in developing scalable applications using the **MERN stack**.
+- 🤖 Currently working on and learning **AI-powered applications, LLM integrations, and AI agents**.
+- ☁️ Hands-on experience with AWS, Docker, CI/CD, and application deployment.
+- 🛠️ Enjoy solving real-world problems through software and automation.
+- 🌱 Always learning, building, and experimenting with new technologies.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-</div>
+---
 
-###
-<h2 align="left">Connect with me</h2>
-<div align="left">
-<a href="https://www.linkedin.com/in/Smayur0" target="_blank">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="LinkedIn Logo" />
-</a>
+## 🧰 Tech Stack
 
-<a href="https://x.com/Smayur0" target="_blank">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="Twitter Logo" />
-</a>
+### Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,redux,tailwind,html,css" />
+</p>
 
-</div>
+### Backend & Database
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,prisma" />
+</p>
 
-###
+### AI & Automation
+<p>
+  <img src="https://skillicons.dev/icons?i=python" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/LLM%20Integration-412991?style=flat&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI%20Agents-6366F1?style=flat&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-111827?style=flat&logoColor=white" />
+</p>
+
+### Cloud & DevOps
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,jenkins,nginx,git,github,linux" />
+</p>
+
+
+
+### Tools & AI Development
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,postman,figma" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white" />
+  <!-- <img src="https://img.shields.io/badge/OpenAI%20Codex-412991?style=flat&logo=openai&logoColor=white" /> -->
+  <img src="https://img.shields.io/badge/Google%20Antigravity-4285F4?style=flat&logo=google&logoColor=white" />
+</p>
+
+
+
+---
+
+## 🚀 What I'm Focused On
+
+- Building production-ready full stack applications.
+- Integrating AI capabilities into real-world products.
+- Exploring LLMs, AI agents, and intelligent automation.
+- Improving application performance, scalability, and architecture.
+
+---
+
+## 🌐 Let's Connect
+
+<p align="left">
+  <a href="https://mayurshelke.dev" target="_blank">Portfolio</a> •
+  <a href="https://www.linkedin.com/in/Smayur0" target="_blank">LinkedIn</a> •
+  <a href="https://x.com/Smayur0" target="_blank">X / Twitter</a>
+</p>
+
+<p align="center">
+  <i>Building things, learning continuously, and turning ideas into products. 🚀</i>
+</p>
